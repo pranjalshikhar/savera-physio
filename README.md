@@ -49,4 +49,4 @@ Edit `src/lib/services.ts`, `src/lib/areas.ts` and `src/lib/faqs.ts` – pages, 
 
 ## Responsive
 
-Mobile-first Tailwind layouts; collapsing mobile menu; 44px+ touch targets; tested breakpoints at `sm` 640, `md` 768, `lg` 1024.
+Mobile-first Tailwind layouts; collapsing mobile menu; 44px+ touch targets; built for breakpoints at `sm` 640, `md` 768, `lg` 1024.
